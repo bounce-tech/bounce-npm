@@ -273,6 +273,32 @@ export const leveragedTokenAbi = [
   },
   {
     "type": "function",
+    "name": "frozenUntil",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256",
+      },
+    ],
+    "stateMutability": "view",
+  },
+  {
+    "type": "function",
+    "name": "frozenUntilL1Block",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256",
+      },
+    ],
+    "stateMutability": "view",
+  },
+  {
+    "type": "function",
     "name": "getAgentSlot",
     "inputs": [
       {
@@ -356,6 +382,19 @@ export const leveragedTokenAbi = [
         "internalType": "address",
       },
     ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool",
+      },
+    ],
+    "stateMutability": "view",
+  },
+  {
+    "type": "function",
+    "name": "isFrozen",
+    "inputs": [],
     "outputs": [
       {
         "name": "",
@@ -1063,6 +1102,11 @@ export const leveragedTokenAbi = [
   },
   {
     "type": "error",
+    "name": "BridgeSettlementPending",
+    "inputs": [],
+  },
+  {
+    "type": "error",
     "name": "CancelDelayNotElapsed",
     "inputs": [],
   },
@@ -1258,6 +1302,11 @@ export const leveragedTokenAbi = [
   {
     "type": "error",
     "name": "NotRedeeming",
+    "inputs": [],
+  },
+  {
+    "type": "error",
+    "name": "PrecompileLib__L1BlockNumberPrecompileFailed",
     "inputs": [],
   },
   {

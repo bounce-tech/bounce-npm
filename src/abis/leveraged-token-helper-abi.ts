@@ -12,6 +12,74 @@ export const leveragedTokenHelperAbi = [
   },
   {
     "type": "function",
+    "name": "getExchangeRateSnapshot",
+    "inputs": [
+      {
+        "name": "extraTokens_",
+        "type": "address[]",
+        "internalType": "address[]",
+      },
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "tuple",
+        "internalType": "struct ILeveragedTokenHelper.ExchangeRateSnapshot",
+        "components": [
+          {
+            "name": "blockNumber",
+            "type": "uint256",
+            "internalType": "uint256",
+          },
+          {
+            "name": "blockTimestamp",
+            "type": "uint256",
+            "internalType": "uint256",
+          },
+          {
+            "name": "l1BlockNumber",
+            "type": "uint256",
+            "internalType": "uint256",
+          },
+          {
+            "name": "tokens",
+            "type": "tuple[]",
+            "internalType": "struct ILeveragedTokenHelper.ExchangeRateToken[]",
+            "components": [
+              {
+                "name": "leveragedTokenAddress",
+                "type": "address",
+                "internalType": "address",
+              },
+              {
+                "name": "exchangeRate",
+                "type": "uint256",
+                "internalType": "uint256",
+              },
+              {
+                "name": "baseAssetContractBalance",
+                "type": "uint256",
+                "internalType": "uint256",
+              },
+              {
+                "name": "totalAssets",
+                "type": "uint256",
+                "internalType": "uint256",
+              },
+              {
+                "name": "isFrozen",
+                "type": "bool",
+                "internalType": "bool",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+    "stateMutability": "view",
+  },
+  {
+    "type": "function",
     "name": "getExchangeRates",
     "inputs": [],
     "outputs": [
@@ -29,6 +97,11 @@ export const leveragedTokenHelperAbi = [
             "name": "exchangeRate",
             "type": "uint256",
             "internalType": "uint256",
+          },
+          {
+            "name": "isFrozen",
+            "type": "bool",
+            "internalType": "bool",
           },
         ],
       },
@@ -274,6 +347,11 @@ export const leveragedTokenHelperAbi = [
             "type": "bool",
             "internalType": "bool",
           },
+          {
+            "name": "isFrozen",
+            "type": "bool",
+            "internalType": "bool",
+          },
         ],
       },
     ],
@@ -389,6 +467,11 @@ export const leveragedTokenHelperAbi = [
           },
           {
             "name": "isStandbyMode",
+            "type": "bool",
+            "internalType": "bool",
+          },
+          {
+            "name": "isFrozen",
             "type": "bool",
             "internalType": "bool",
           },
@@ -545,6 +628,11 @@ export const leveragedTokenHelperAbi = [
                 "type": "uint256",
                 "internalType": "uint256",
               },
+              {
+                "name": "isFrozen",
+                "type": "bool",
+                "internalType": "bool",
+              },
             ],
           },
         ],
@@ -571,6 +659,11 @@ export const leveragedTokenHelperAbi = [
             "name": "totalAssets",
             "type": "uint256",
             "internalType": "uint256",
+          },
+          {
+            "name": "isFrozen",
+            "type": "bool",
+            "internalType": "bool",
           },
         ],
       },
